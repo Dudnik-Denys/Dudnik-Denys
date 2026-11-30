@@ -49,13 +49,13 @@ But testing is not the only thing I do. I like to understand how the whole produ
 **Languages**
 
 <p align="left">
-  <img src="assets/stack/languages.svg" height="48" alt="Python, TypeScript, JavaScript, Swift, SQL, Bash, HTML, CSS" />
+  <img src="assets/stack/languages.svg" height="48" alt="Python, TypeScript, JavaScript, Swift" />
 </p>
 
 **Frontend**
 
 <p align="left">
-  <img src="assets/stack/frontend.svg" height="48" alt="Svelte, SvelteKit, Vue, Nuxt, Pinia, Tailwind CSS, Sass, Vite, Bun, npm" />
+  <img src="assets/stack/frontend.svg" height="48" alt="HTML, CSS, Svelte, SvelteKit, Vue, Nuxt, Pinia, Tailwind CSS, Sass, Vite, Bun, npm" />
 </p>
 
 **Backend & APIs**
@@ -73,7 +73,7 @@ But testing is not the only thing I do. I like to understand how the whole produ
 **Databases & messaging**
 
 <p align="left">
-  <img src="assets/stack/data.svg" height="48" alt="PostgreSQL, Redis, MongoDB, RabbitMQ, Kafka" />
+  <img src="assets/stack/data.svg" height="48" alt="SQL, PostgreSQL, Redis, MongoDB, RabbitMQ, Kafka" />
 </p>
 
 **iOS**
@@ -91,7 +91,7 @@ But testing is not the only thing I do. I like to understand how the whole produ
 **DevOps & infrastructure**
 
 <p align="left">
-  <img src="assets/stack/devops.svg" height="48" alt="Docker, Kubernetes, Jenkins, Nginx, Linux, Git, GitHub, GitLab" />
+  <img src="assets/stack/devops.svg" height="48" alt="Docker, Kubernetes, Jenkins, Nginx, Linux, Bash, Git, GitHub, GitLab" />
 </p>
 
 **Monitoring & logs**
